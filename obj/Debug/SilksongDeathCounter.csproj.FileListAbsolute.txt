@@ -1,0 +1,16 @@
+C:\Users\PC\source\repos\SilksongDeathCounter\bin\Debug\SilksongDeathCounter.dll
+C:\Users\PC\source\repos\SilksongDeathCounter\bin\Debug\SilksongDeathCounter.pdb
+C:\Users\PC\source\repos\SilksongDeathCounter\obj\Debug\SilksongDeathCounter.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\SilksongDeathCounter\obj\Debug\SilksongDeathCounter.Properties.Resources.resources
+C:\Users\PC\source\repos\SilksongDeathCounter\obj\Debug\SilksongDeathCounter.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\SilksongDeathCounter\obj\Debug\SilksongDeathCounter.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\SilksongDeathCounter\obj\Debug\SilksongDeathCounter.dll
+C:\Users\PC\source\repos\SilksongDeathCounter\obj\Debug\SilksongDeathCounter.pdb
+C:\Users\PC\source\repos\Silksong_Crest\obj\Debug\SilksongDeathCounter.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\Silksong_Crest\obj\Debug\SilksongCrestChoice.Properties.Resources.resources
+C:\Users\PC\source\repos\Silksong_Crest\obj\Debug\SilksongDeathCounter.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\Silksong_Crest\obj\Debug\SilksongDeathCounter.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Silksong_Crest\bin\Debug\SilksongCrestChoice.dll
+C:\Users\PC\source\repos\Silksong_Crest\bin\Debug\SilksongCrestChoice.pdb
+C:\Users\PC\source\repos\Silksong_Crest\obj\Debug\SilksongCrestChoice.dll
+C:\Users\PC\source\repos\Silksong_Crest\obj\Debug\SilksongCrestChoice.pdb
