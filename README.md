@@ -7,7 +7,7 @@
 
 **Choose your starting Crest!** This mod lets you pick which Crest you want to begin your adventure with - no need to wait until you find a Chapel. Start with Hunter, Reaper, Wanderer, Beast, Witch, Shaman, Architect, or even Cursed! Perfect for trying different playstyles or challenging yourself from the start.
 
-![Crest Selection Screen](screenshots/crest_selection.png)
+![Crest Selection Screen](167-1757785892-50465992.webp)
 _The Crest selection screen showing all 8 available Crests_
 
 ---
@@ -35,7 +35,7 @@ In the base game, you're always stuck with Hunter Crest at the beginning, and yo
 
 When you click **"New Game"** from the main menu, instead of jumping straight into the game, a custom Crest selection screen appears showing you all 8 available Crests as beautiful cards.
 
-![Main Menu](screenshots/main_menu.png)
+![Main Menu](167-1759935175-1443624423.webp)
 _Click "New Game" to see the Crest selection screen_
 
 Simply:
@@ -44,7 +44,7 @@ Simply:
 2. Confirm your choice
 3. Start your adventure with your chosen Crest!
 
-![Crest Cards](screenshots/crest_cards.png)
+![Crest Cards](167-1757785880-417205046.webp)
 _Each Crest is displayed as a beautiful card with its icon_
 
 The mod remembers your choice separately for each save slot (Save 1, Save 2, Save 3, Save 4), so you can have different Crests on different saves.
@@ -59,7 +59,7 @@ The mod remembers your choice separately for each save slot (Save 1, Save 2, Sav
 - ✅ **Works with all Acts** - Start with Act 1, Act 2, or Act 3
 - ✅ **Full compatibility** - Properly handles unlocks, UI, saves, and Steel Soul mode
 
-![All Crests](screenshots/all_crests.png)
+![All Crests](167-1757785868-1552380009.webp)
 _All 8 Crests available: Hunter, Reaper, Wanderer, Beast, Witch, Shaman, Architect, and Cursed_
 
 ---
@@ -239,18 +239,6 @@ Created by **[Rexxah](https://www.nexusmods.com/hollowknightsilksong/users/54723
 - **Download**: [Get the latest version](https://www.nexusmods.com/hollowknightsilksong/mods/167?tab=files)
 - **Bug Reports**: [Report on Nexus Mods](https://www.nexusmods.com/hollowknightsilksong/mods/167?tab=bugs)
 - **Discussion**: [Join the conversation](https://www.nexusmods.com/hollowknightsilksong/mods/167?tab=posts)
-
----
-
-## 📸 Screenshots
-
-To add screenshots to this README, create a `screenshots` folder in your repository and add the following images:
-
-- `crest_selection.png` - The main Crest selection screen
-- `main_menu.png` - The main menu with "New Game" option
-- `crest_cards.png` - Close-up of the Crest cards
-- `all_crests.png` - Overview of all 8 available Crests
-- `gameplay.png` - (Optional) In-game screenshot showing the selected Crest in action
 
 ---
 
