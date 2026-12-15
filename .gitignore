@@ -1,0 +1,13 @@
+# Build output and IDE files
+bin/
+obj/
+*.user
+.vs/
+
+# Decompiled game code (reference only - Team Cherry property, never commit)
+GameDisasemmbly/
+
+# Game, Unity, PlayMaker and BepInEx assemblies: copy them from your own game
+# installation (see "Building from source" in README.md) - never commit them
+libs/
+*.dll

@@ -1,0 +1,166 @@
+[center][size=6][b]🎯 Silksong Crest Choice[/b][/size]
+[size=4]Version 3.0.0 - Sea of Sorrow update[/size][/center]
+
+[line]
+
+[size=5][b]📖 Overview[/b][/size]
+
+Silksong Crest Choice is a BepInEx mod that lets you pick the Crest you start Hollow Knight: Silksong with. When you create a new save, a selection screen opens and you begin your adventure with the Crest you chose, instead of always starting as Hunter.
+
+You still collect every Crest: the Hunter Crest you skipped is handed to you later in the game. Great for challenge runs, trying new builds, or giving your next playthrough a fresh start.
+
+[size=5][b]🆕 New in 3.0.0[/b][/size]
+[list]
+[*][b]New selection screen[/b] - animated Crest cards and a large detail panel with icon, name and description.
+[*][b]Seafarer Crest[/b] from the Sea of Sorrow DLC.
+[*][b]Crest evolutions[/b] - start with Hunter Evolution 1 or 2, or Seafarer Evolution 1.
+[*][b]Cloakless challenge[/b] - start without a crest, cloak and needle.
+[*][b]Controller and keyboard support[/b] on the selection screen.
+[*][b]11 languages[/b] - the mod follows the language you picked in the game.
+[/list]
+
+[size=5][b]✨ Features[/b][/size]
+
+[b]🃏 13 starts on 9 cards[/b]
+[list]
+[*][b]Hunter[/b] - Normal, Evolution 1, Evolution 2
+[*][b]Reaper[/b]
+[*][b]Wanderer[/b]
+[*][b]Beast[/b]
+[*][b]Witch[/b]
+[*][b]Shaman[/b]
+[*][b]Architect[/b]
+[*][b]Seafarer[/b] - Normal, Evolution 1 (Sea of Sorrow DLC)
+[*][b]Challenge[/b] - Cursed, Cloakless
+[/list]
+
+[b]💾 One choice per save[/b]
+[list]
+[*]Each of the four save slots remembers its own Crest and variant.
+[*]The screen opens on the Crest you last chose for that slot.
+[*]Works with [b]Steel Soul[/b] saves.
+[/list]
+
+[b]🧭 Your progression stays complete[/b]
+[list]
+[*]The place where the game would give you your starting Crest, usually its Chapel, gives you the [b]Hunter Crest[/b] instead.
+[*]That Chapel stays fully playable, including its boss and memory.
+[*]All other Chapels and Crests work exactly like in the base game.
+[*]If Eva upgrades the Hunter Crest before you own it, the upgrade is kept for you and you receive the upgraded Crest directly.
+[*]The Bell Beast can be reached with every start, even without a needle.
+[/list]
+
+[b]🎮 Made to feel native[/b]
+[list]
+[*]Mouse, keyboard and controller, using the game's own menu bindings.
+[*]Crest names and descriptions come from the game itself, so they are always correct and translated.
+[*]The mod's texts follow the game language: English, French, German, Spanish, Italian, Portuguese (BR), Russian, Japanese, Korean, Chinese (Simplified and Traditional).
+[/list]
+
+[size=5][b]💀 Challenge starts[/b][/size]
+[list]
+[*][b]Cursed[/b] - wear the Cursed Crest from the very first minute.
+[*][b]Cloakless[/b] - no crest, no cloak, no needle. Hornet fights with her bare hands, and tools, the map and the journal are unavailable until she gets a crest again.
+[/list]
+Early fights are not rebalanced, so both are meant to be brutal. If you finish a game that started Cursed or Cloakless, please post a video or a link on this page!
+
+[b]🔑 When do I get the Hunter Crest?[/b] (story spoilers)
+[spoiler]
+[b]Hunter and its evolutions:[/b] you own it from the start.
+[b]Reaper, Wanderer, Beast, Shaman, Architect:[/b] in the Chapel of your starting Crest.
+[b]Witch:[/b] when the Belltown doctor heals the curse.
+[b]Seafarer:[/b] where the game would give you the Seafarer Crest.
+[b]Cursed:[/b] in the curse scene in Shellwood.
+[b]Cloakless:[/b] when Hornet obtains her first crest, or when she recovers her belongings in The Slab.
+
+If Hornet is captured and taken to The Slab, recovering her gear gives back the Crest she was captured with.
+[/spoiler]
+
+[size=5][b]📦 Requirements[/b][/size]
+[list]
+[*][url=https://github.com/BepInEx/BepInEx/releases]BepInEx 5[/url] (5.4.23.3 or a newer 5.x version, x64) installed in the game folder.
+[*]The current version of Hollow Knight: Silksong.
+[*]The Sea of Sorrow DLC is only needed for the Seafarer Crest.
+[/list]
+
+[size=5][b]🔧 Installation[/b][/size]
+
+[b]Vortex (recommended)[/b]
+[list=1]
+[*]Install BepInEx 5 for Silksong (once).
+[*]Click [b]Mod Manager Download[/b] - Vortex installs the mod automatically.
+[/list]
+
+[b]Manual[/b]
+[list=1]
+[*]Install BepInEx 5 into the Silksong installation folder and run the game once.
+[*]Download the archive and place the files as shown below.
+[*]Start the game and choose [b]New Game[/b] - the selection screen opens automatically.
+[/list]
+[code]Hollow Knight Silksong/
+└── BepInEx/
+    └── plugins/
+        └── SilksongCrestChoice/
+            ├── SilksongCrestChoice.dll
+            └── crest_bundle[/code]
+
+[b]⬆️ Upgrading from 2.x[/b]
+[list]
+[*]Replace [b]both[/b] files. The new selection screen needs the new [i]crest_bundle[/i].
+[*]Your saves and your config file are kept.
+[*]If you had already bound the Chapel of your starting Crest, it may appear open again. Binding it once more is harmless.
+[/list]
+
+[size=5][b]🎮 Controls[/b][/size]
+
+[b]Controller[/b]
+[list]
+[*][b]D-pad / left stick[/b] - select a Crest
+[*][b]LB / RB[/b] - change the variant
+[*][b]Confirm / Cancel[/b] - start the game / go back
+[/list]
+[b]Keyboard[/b]
+[list]
+[*][b]Arrow keys[/b] (or your menu bindings) - select a Crest
+[*][b]Q / E[/b] - change the variant
+[*][b]Enter / Esc[/b] - start the game / go back
+[/list]
+[b]Mouse[/b]
+[list]
+[*][b]Click a card[/b] - select a Crest
+[*][b]Mouse wheel, arrows or the dots below the name[/b] - change the variant
+[*][b]Click the large panel[/b] or double-click the card - start the game
+[/list]
+
+[size=5][b]⚙️ Configuration[/b][/size]
+
+You do not need to edit anything, the selection screen saves your choice for you. The config file is created on the first start:
+[code]BepInEx/config/com.peacestudio.silksongcrestchoice.cfg[/code]
+[code][SaveSlots]
+Save1 = Hunter
+Save1ChapelBound = false
+Save1StoredHunterUpgrade =[/code]
+[list]
+[*][b]Save1 - Save4[/b] - the starting Crest of each slot. Changing it by hand does not change the Crest of an existing save.
+[*][b]ChapelBound[/b] - written by the mod: true once you received the Hunter Crest.
+[*][b]StoredHunterUpgrade[/b] - written by the mod: an upgrade from Eva that is waiting for you.
+[/list]
+
+[size=5][b]⚠️ Known limitations[/b][/size]
+[list]
+[*]Cloakless uses the game's own state without gear, which may also limit some movement abilities.
+[*]With an evolved Hunter start you already own Eva's upgrades, but she may still offer them in dialogue.
+[/list]
+
+[size=5][b]❓ Troubleshooting[/b][/size]
+[list]
+[*][b]The game starts without the selection screen?[/b] Make sure the [i]crest_bundle[/i] file is next to the DLL in BepInEx/plugins/SilksongCrestChoice. Without it, the game starts normally with the Hunter Crest.
+[*][b]A card or variant is missing?[/b] Crests that your game version does not have are hidden.
+[*][b]Nothing works at all?[/b] Check that BepInEx is installed (a BepInEx/LogOutput.log file appears after starting the game) and look for the line "Silksong Crest Choice 3.0.0 loaded" in that log. Please attach that log to bug reports.
+[/list]
+
+[size=5][b]🗑️ Uninstall[/b][/size]
+Delete the folder [i]BepInEx/plugins/SilksongCrestChoice[/i]. On saves with a different starting Crest, get the Hunter Crest first - without the mod, nothing hands it over any more.
+
+[line]
+[b]Nexus Mods is the only official download for this mod.[/b] Re-uploads and mirrors are not authorized.
