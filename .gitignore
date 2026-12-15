@@ -11,3 +11,6 @@ GameDisasemmbly/
 # installation (see "Building from source" in README.md) - never commit them
 libs/
 *.dll
+
+# Nexus page texts, kept locally
+docs/nexus/
